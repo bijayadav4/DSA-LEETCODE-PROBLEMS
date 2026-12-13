@@ -560,6 +560,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0077-combinations](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0077-combinations/) | Medium |
 | [0078-subsets](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0090-subsets-ii/) | Medium |
+| [0113-path-sum-ii](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0113-path-sum-ii/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0216-combination-sum-iii](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0216-combination-sum-iii/) | Medium |
 ## Tree
@@ -573,6 +574,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0112-path-sum/) | Easy |
+| [0113-path-sum-ii](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0113-path-sum-ii/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0543-diameter-of-binary-tree/) | Easy |
@@ -592,6 +594,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0112-path-sum/) | Easy |
+| [0113-path-sum-ii](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0113-path-sum-ii/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0543-diameter-of-binary-tree/) | Easy |
@@ -697,6 +700,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0112-path-sum/) | Easy |
+| [0113-path-sum-ii](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0113-path-sum-ii/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/bijayadav4/DSA-LEETCODE-PROBLEMS/tree/main/0543-diameter-of-binary-tree/) | Easy |
